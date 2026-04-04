@@ -1,4 +1,36 @@
 
-p {
-    background-color: red;
+
+header {
+    display:inline-flex;
+    justify-content: space-between;
+    background-color: palegoldenrod;
+    align-items: center;
+    color: darkmagenta;
+    width:calc(100% - 2rem);
+    padding: 1rem;
 }
+
+ol {
+    display: flex;
+    gap:0.5rem;
+
+    border: 2px;
+    border-style: solid;
+    flex-wrap: wrap;
+}
+
+li {
+    color: darkmagenta;
+    font-weight: bold;
+    
+}
+
+li p {
+    font-weight: 400;
+}
+
+body {
+    margin:0;
+    width:100%;
+}
+
